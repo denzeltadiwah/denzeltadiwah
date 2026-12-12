@@ -1,59 +1,54 @@
 # Hi, I'm Denzel Matapuri
 
-**Aspiring Data Engineer | SQL, Python & Data Pipelines**
+**Data, application and operational-support projects**
 
-I am building the skills to turn raw data into clean models, reliable pipelines, and useful answers. My work is data-engineering-first: SQL, Python, PostgreSQL, data quality, and clear documentation are the foundation. iOS applications are practical source systems for the data, while AI is a carefully bounded way to deliver insights from trusted metrics.
+I turn operational questions into defined data, working interfaces and checks that can be explained. My main direction is data; web, mobile and AI are practical applications of that work.
 
-## Project roadmap
+## Selected work
 
-I am developing a public, project-based data-engineering portfolio. The goal is not to collect tools or publish tutorial copies; it is to build small, reproducible projects that become stronger evidence over time.
+### KayDee Wi-Fi reporting
 
-My current learning path:
+**Status:** working internal web dashboard, substantially AI-assisted  
+**Stack:** Node.js, vanilla JavaScript, PostgreSQL and REST APIs
 
-1. **Data Engineering Labs** - SQL, Python, PostgreSQL, data modelling, and validation on small practical datasets.
-2. **Payday Ledger** - a personal finance data model and SQL analysis project.
-3. **Rewind** - a Python and PostgreSQL data-cleaning pipeline for anonymised activity data.
-4. **Storm Report** - API ingestion, data checks, dbt transformations, and tested analysis tables.
-5. **FactoryFlow** - a scheduled pipeline using synthetic manufacturing data.
-6. **Mobile Insights Data Platform** - a flagship pipeline from app events to BigQuery, dbt, and trusted product metrics.
-7. **Grounded Mobile Insights** - an AI layer that explains verified metrics and refuses unsupported claims.
+I defined reporting questions and data boundaries, directed the build, and checked import rules and synthetic reconciliation cases. The public example separates:
 
-iOS and AI are deliberate parts of the portfolio, but not substitutes for the engineering underneath it. I am learning enough SwiftUI to design and emit useful product events; the AI work comes only after the pipeline has produced trustworthy metrics.
+- activation date from import date;
+- a missing price from a zero price; and
+- estimated activation value from money actually received.
 
-## Professional transition
+No customer records, voucher codes, admin links or secrets are public.
 
-I completed an MSc in Computer Science, specialising in Applied Data Science & AI, at Vistula University in March 2026. Alongside and after my studies, I have worked as a Production Line Operative at Putka in Jawczyce, Poland (February 2025-present), packaging bakery products and operating production machinery in a process- and quality-driven environment.
+### Vistula ETL comparison
 
-This is a deliberate career transition, not a hidden gap. My current role has supported me while I completed postgraduate study and now build the technical evidence needed for a data-engineering role.
+**Status:** completed academic comparison  
+**Tools:** Apache Airflow, Airbyte, Pentaho Data Integration and PostgreSQL
 
-Before that, I worked at Rhodes University in technical support roles, including lecture-venue helpdesk support and residence-network support. Those roles developed practical habits I will carry into engineering work: troubleshooting, working to defined processes, documentation, and clear communication.
+My thesis compared the three approaches using the same synthetic sales, customer and inventory datasets and a PostgreSQL target. I focused on setup, data-quality handling, monitoring, recovery and operational trade-offs rather than claiming a universal winner.
 
-## Education
+### Monthend
 
-- **MSc Computer Science - Applied Data Science & Artificial Intelligence**, Vistula University (September 2024-March 2026)
-- **BSc Computer Science & Information Systems**, Rhodes University (March 2021-December 2024, distinction average: 80%)
+**Status:** working SwiftUI app in pre-TestFlight QA, AI-assisted  
+**Stack:** SwiftUI, SwiftData and XCTest
 
-## Skills I am building
+Monthend is a local-first shift-pay and household-planning app. I directed product rules, clarified calculations, reviewed behaviour and kept written QA gates and device checks. It is not App Store released.
 
-- **Core:** SQL, Python, PostgreSQL, Git, data modelling, data quality
-- **Pipeline practice:** ETL/ELT, testing, logging, documentation, dbt, BigQuery
-- **Applied platforms:** iOS/SwiftUI event design, mobile analytics, and responsible AI evaluation
+[View the Monthend repository](https://github.com/denzeltadiwah/Monthend)
 
-## Learning commitments
+## Experience behind the work
 
-Before applying for data-engineering roles, I plan to complete:
+- Since 26 February 2025, I have worked in packaging and machine operation at the Putka production site in Jawczyce. This is production experience, not an IT role.
+- From 2022 to 2024, I was a Lecture Venue Student Technician at Rhodes University, providing frontline technical support and communicating with academic staff.
+- In 2024, I supported third-year Computer Science practicals as a tutor at Rhodes University.
+- I was awarded a master's degree in Computer Science (`magister inżynier`), Applied Data Analytics and AI, at Vistula University on 20 March 2026.
+- I completed a Bachelor of Science in Computer Science and Information Systems at Rhodes University in 2023; it was conferred in 2024, with distinctions in both subjects.
 
-- Google - Introduction to Git and GitHub
-- University of Michigan - Python for Everybody Specialization
-- IBM - Data Engineering Professional Certificate
+## How I work with AI
 
-Certificates will support my portfolio, not replace it. Each completed project will include a clear question, architecture, setup instructions, data/privacy notes, and an honest reflection on trade-offs.
+AI can help me draft and implement quickly. I still define the requirement, inspect the generated code, test normal and contradictory data, and record what passed or remains uncertain. I do not present AI-assisted work as independently authored code.
 
-## Connect
+## Contact
 
-- Portfolio: [denzeltadiwah.netlify.app](https://denzeltadiwah.netlify.app/)
-- LinkedIn: [denzel-matapuri](https://www.linkedin.com/in/denzel-matapuri/)
+- [Portfolio](https://denzeltadiwah.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/denzel-matapuri/)
 - [Email me](mailto:denzeltadiwah@gmail.com)
-
-> I am building in public with patience: small increments, visible evidence, and honest learning.
-  
