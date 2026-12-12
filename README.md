@@ -38,10 +38,11 @@ Monthend is a local-first shift-pay and household-planning app. I directed produ
 ## Experience behind the work
 
 - Since 26 February 2025, I have worked in packaging and machine operation at the Putka production site in Jawczyce. This is production experience, not an IT role.
-- From 2022 to 2024, I was a Lecture Venue Student Technician at Rhodes University, providing frontline technical support and communicating with academic staff.
-- In 2024, I supported third-year Computer Science practicals as a tutor at Rhodes University.
+- From January 2022 to June 2024, I was a Lecture Venue Student Technician at Rhodes University, providing frontline technical support and communicating with academic staff.
+- From January 2022 to June 2024, I tutored Computer Science at Rhodes University, including third-year practicals in 2024.
 - I was awarded a master's degree in Computer Science (`magister inżynier`), Applied Data Analytics and AI, at Vistula University on 20 March 2026.
 - I completed a Bachelor of Science in Computer Science and Information Systems at Rhodes University in 2023; it was conferred in 2024, with distinctions in both subjects.
+- I also completed a Bachelor of Science with Honours in Computer Science at Rhodes University in 2024.
 
 ## How I work with AI
 
